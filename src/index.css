@@ -15,6 +15,11 @@
   font-weight: 400;
 }
 
+[data-theme='dark'] {
+  color: #e8e6ef;
+  background: #1a1922;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -22,7 +27,6 @@
 html {
   min-width: 320px;
   min-height: 100%;
-  background: #fff;
 }
 
 body {
@@ -40,4 +44,9 @@ textarea {
 ::selection {
   color: #4a3e6e;
   background: #e8defa;
+}
+
+[data-theme='dark'] ::selection {
+  color: #f0ebff;
+  background: #5a4a8a;
 }

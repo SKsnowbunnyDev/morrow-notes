@@ -1,6 +1,6 @@
 # Morrow
 
-A calm, Markdown-first space for notes and project planning. Notes and projects are saved in your browser, so your workspace is ready when you come back.
+A calm, Markdown-first space for notes and project planning. Everything stays in your browser — no account, no cloud.
 
 ## Get started
 
@@ -9,12 +9,44 @@ npm install
 npm run dev
 ```
 
+Build for production:
+
+```sh
+npm run build
+npm run preview
+```
+
 ## Features
 
-- Write and preview Markdown notes, including headings, lists, task checkboxes, quotes, links, and code.
-- Organize notes into projects, star favorites, and search note titles and content.
-- Track project tasks and progress alongside your notes.
-- Create and export `.md` notes; workspace content is stored in browser local storage.
-- Use `Ctrl/Cmd + K` to search or `Ctrl/Cmd + Shift + N` to create a note.
+- Write and preview Markdown (headings, lists, tasks, quotes, code, tables, links)
+- Organize notes into colored projects; star favorites; search titles and content
+- Project tasks with progress
+- Import / export `.md` files
+- Dark mode, responsive layout, keyboard shortcuts
+- Data lives in `localStorage` on this device
 
-The gentle entrance, staggered surfaces, and springy hover feedback take inspiration from the animated content and micro-interaction patterns in [React Bits](https://reactbits.dev/).
+### Shortcuts
+
+| Shortcut | Action |
+|----------|--------|
+| `⌘/Ctrl + K` | Focus search |
+| `⌘/Ctrl + Shift + N` | New note |
+| `⌘/Ctrl + E` | Toggle write / preview |
+| `Esc` | Close mobile nav |
+
+## Architecture
+
+```
+src/
+  App.jsx              # Shell + orchestration
+  components/          # Icon, MarkdownPreview, ErrorBoundary
+  hooks/               # useLocalStorage
+  data/                # Seed notes & projects
+  utils/               # ids, markdown renderer
+```
+
+Storage keys are namespaced as `morrow-*` so older demo data does not collide.
+
+## License
+
+MIT — use it, fork it, make it yours.

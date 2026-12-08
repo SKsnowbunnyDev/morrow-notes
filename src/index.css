@@ -1,52 +1,25 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700&display=swap');
-
-:root {
-  font-family: 'DM Sans', 'Segoe UI', sans-serif;
-  --sans: 'DM Sans', 'Segoe UI', sans-serif;
-  --heading: 'Manrope', 'Segoe UI', sans-serif;
-  --mono: 'DM Mono', Consolas, monospace;
-  color: #292a35;
-  background: #fff;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  font-optical-sizing: auto;
-  font-weight: 400;
-}
-
-[data-theme='dark'] {
-  color: #e8e6ef;
-  background: #1a1922;
-}
-
-* {
+/* base resets live in App.css; keep entry minimal */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
-html {
-  min-width: 320px;
-  min-height: 100%;
+html,
+body,
+#root {
+  height: 100%;
 }
 
 body {
-  min-width: 320px;
-  min-height: 100vh;
   margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 button,
 input,
 textarea {
-  font-family: inherit;
-}
-
-::selection {
-  color: #4a3e6e;
-  background: #e8defa;
-}
-
-[data-theme='dark'] ::selection {
-  color: #f0ebff;
-  background: #5a4a8a;
+  font: inherit;
 }

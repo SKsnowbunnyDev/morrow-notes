@@ -1,13 +1,17 @@
 {
   "name": "morrow-notes",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
+  "description": "A calm, Markdown-first notes and project planner that stays in your browser.",
+  "author": "SKsnowbunnyDev",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "oxlint src",
+    "lint:fix": "oxlint src --fix"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -19,5 +23,8 @@
     "@vitejs/plugin-react": "^6.3.0",
     "oxlint": "^1.94.0",
     "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
